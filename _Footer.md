@@ -1,1 +1,1 @@
-<hr>
+This is my custom footer. Learning a lot today.
